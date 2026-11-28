@@ -9,7 +9,7 @@ import drinks from "../data/flashcards/drinks.json";
 import { getFlashcardIllustration } from "../assets/flashcardArt";
 
 const TARGET_IDS = new Set([
-  "drinks-smoothie", "drinks-soda", "drinks-mineral-water", "drinks-sparkling-water",
+  "drinks-lemonade", "drinks-smoothie", "drinks-soda", "drinks-mineral-water", "drinks-sparkling-water",
   "drinks-milkshake", "drinks-sports-drink", "drinks-coconut-water", "drinks-orange-juice",
   "drinks-apple-juice", "drinks-grape-juice", "drinks-iced-tea", "drinks-iced-coffee",
   "drinks-milk-tea", "drinks-green-tea", "drinks-black-tea", "drinks-herbal-tea",
@@ -40,7 +40,7 @@ function expectSafeSvg(svg: string, cardId: string): void {
 }
 
 describe("饮品定制 SVG 插画", () => {
-  it("只将 25 个目标词条连接到同名安全资源", () => {
+  it("只将 26 个目标词条连接到同名安全资源", () => {
     let count = 0;
     for (const card of drinks.cards) {
       if (!TARGET_IDS.has(card.id)) {
@@ -54,7 +54,7 @@ describe("饮品定制 SVG 插画", () => {
       if (!svg) throw new Error(`${card.id} 缺少 SVG`);
       expectSafeSvg(svg, card.id);
     }
-    expect(count).toBe(25);
+    expect(count).toBe(26);
   });
 
   it("没有完全相同的 SVG", () => {

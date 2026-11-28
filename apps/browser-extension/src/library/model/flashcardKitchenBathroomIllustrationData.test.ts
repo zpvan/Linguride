@@ -1,6 +1,6 @@
 /**
  * @file flashcardKitchenBathroomIllustrationData.test.ts
- * @description 厨房、浴室SVG资源检查与全部473张定制插画完成度验证
+ * @description 厨房、浴室SVG资源检查与全部474张定制插画完成度验证
  */
 
 import { describe, expect, it } from "vitest";
@@ -63,7 +63,7 @@ const EXPECTED_ILLUSTRATION_IDS = new Set([
   "vegetables-okra", "vegetables-artichoke", "vegetables-bok-choy",
   "food-yogurt", "food-jam", "food-peanut-butter", "food-cereal", "food-oatmeal",
   "food-toast", "food-sausage", "food-ham", "food-chicken", "food-pork", "food-lamb", "food-fish",
-  "drinks-smoothie", "drinks-soda", "drinks-mineral-water", "drinks-sparkling-water",
+  "drinks-lemonade", "drinks-smoothie", "drinks-soda", "drinks-mineral-water", "drinks-sparkling-water",
   "drinks-milkshake", "drinks-sports-drink", "drinks-coconut-water", "drinks-orange-juice",
   "drinks-apple-juice", "drinks-grape-juice", "drinks-iced-tea", "drinks-iced-coffee",
   "drinks-milk-tea", "drinks-green-tea", "drinks-black-tea", "drinks-herbal-tea",
@@ -199,13 +199,13 @@ describe("厨房与浴室定制 SVG", () => {
     }
   });
 
-  it("全部473张组合Emoji已替换且24类仍为768张", () => {
+  it("全部474张组合Emoji已替换且24类仍为768张", () => {
     const allDecks = { animals, shapes, colors, actions, transport, fruits, vegetables, food, drinks, clothing, school, toys, furniture, appliances, kitchen, bathroom, sports, "bicycle-parts": bicycleParts, weather, "marine-animals": marineAnimals, jobs, music, places, emotions };
     const cards = Object.values(allDecks).flatMap((deck) => deck.cards);
     expect(cards).toHaveLength(768);
     expect(Object.values(allDecks).every((deck) => deck.cards.length === 32)).toBe(true);
     expect(cards.filter((card) => card.art.kind === "illustration").map((card) => card.id).sort())
       .toEqual([...EXPECTED_ILLUSTRATION_IDS].sort());
-    expect(EXPECTED_ILLUSTRATION_IDS.size).toBe(473);
+    expect(EXPECTED_ILLUSTRATION_IDS.size).toBe(474);
   });
 });

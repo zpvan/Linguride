@@ -66,8 +66,8 @@
       "id": "drinks-lemonade",
       "word": "lemonade",
       "art": {
-        "kind": "emoji",
-        "emoji": "🍋"
+        "kind": "illustration",
+        "illustration": "drinks-lemonade"
       },
       "background": [
         "#e0f7fa",

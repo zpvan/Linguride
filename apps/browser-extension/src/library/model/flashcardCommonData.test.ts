@@ -60,7 +60,7 @@ const expectedEmoji: Record<string, string[]> = {
 };
 
 const originalIllustrationIds = new Set([
-  "drinks-smoothie", "drinks-soda", "clothing-shirt", "furniture-table", "furniture-lamp", "bathroom-bathtub", "bathroom-mirror",
+  "drinks-lemonade", "drinks-smoothie", "drinks-soda", "clothing-shirt", "furniture-table", "furniture-lamp", "bathroom-bathtub", "bathroom-mirror",
 ]);
 
 const expectedBackgrounds: Record<string, [string, string]> = {
