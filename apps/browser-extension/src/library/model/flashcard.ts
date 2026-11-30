@@ -28,6 +28,7 @@ export const FLASHCARD_CATEGORY_IDS = [
   "music",
   "places",
   "emotions",
+  "body",
 ] as const;
 export type FlashcardCategoryId = (typeof FLASHCARD_CATEGORY_IDS)[number];
 
@@ -89,6 +90,7 @@ export const FLASHCARD_CATEGORY_META: Record<
   music: { name: "乐器与音乐", emoji: "🎵" },
   places: { name: "城市与社区场所", emoji: "🏙️" },
   emotions: { name: "情绪与感觉", emoji: "😊" },
+  body: { name: "身体部位", emoji: "🧍" },
 };
 
 function isRecord(value: unknown): value is Record<string, unknown> {

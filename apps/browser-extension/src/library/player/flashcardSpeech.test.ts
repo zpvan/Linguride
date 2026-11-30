@@ -82,6 +82,12 @@ describe("buildFlashcardSpeechText", () => {
     );
   });
 
+  it("身体部位使用 This is my 例句", () => {
+    expect(buildFlashcardSpeechText("body", "hand")).toBe(
+      "hand, hand, hand. This is my hand."
+    );
+  });
+
   it("动作使用 I can 例句", () => {
     expect(buildFlashcardSpeechText("actions", "run")).toBe(
       "run, run, run. I can run."

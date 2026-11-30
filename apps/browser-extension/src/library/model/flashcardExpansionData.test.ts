@@ -22,6 +22,7 @@ import marineAnimals from "../data/flashcards/marine-animals.json";
 import music from "../data/flashcards/music.json";
 import places from "../data/flashcards/places.json";
 import emotions from "../data/flashcards/emotions.json";
+import body from "../data/flashcards/body.json";
 import school from "../data/flashcards/school.json";
 import shapes from "../data/flashcards/shapes.json";
 import sports from "../data/flashcards/sports.json";
@@ -42,6 +43,7 @@ import { jobsExpansion } from "./__fixtures__/flashcardJobsExpansion";
 import { musicExpansion } from "./__fixtures__/flashcardMusicExpansion";
 import { placesExpansion } from "./__fixtures__/flashcardPlacesExpansion";
 import { emotionsExpansion } from "./__fixtures__/flashcardEmotionsExpansion";
+import { bodyExpansion } from "./__fixtures__/flashcardBodyExpansion";
 import { isFlashcardDeck, type FlashcardCategoryId } from "./flashcard";
 
 function expectExpansion(
@@ -210,6 +212,19 @@ describe("第十二批情绪与感觉认图卡片", () => {
     expect(allDecks).toHaveLength(24);
     for (const deck of allDecks) expect(deck.cards).toHaveLength(32);
     expect(allDecks.reduce((total, deck) => total + deck.cards.length, 0)).toBe(768);
+  });
+});
+
+describe("第十三批身体部位认图卡片", () => {
+  it("身体部位分类包含 32 张且总数为 800", () => {
+    expectExpansion(body, "body", bodyExpansion);
+    const allDecks = [
+      animals, shapes, colors, actions, transport, fruits, vegetables, food,
+      drinks, clothing, school, toys, furniture, appliances, kitchen, bathroom, sports, bicycleParts, weather, marineAnimals, jobs, music, places, emotions, body,
+    ];
+    expect(allDecks).toHaveLength(25);
+    for (const deck of allDecks) expect(deck.cards).toHaveLength(32);
+    expect(allDecks.reduce((total, deck) => total + deck.cards.length, 0)).toBe(800);
   });
 
   it("颜色不再包含难以区分的米白和蓝绿色近义色卡", () => {

@@ -1,6 +1,6 @@
 /**
  * @file flashcardKitchenBathroomIllustrationData.test.ts
- * @description 厨房、浴室SVG资源检查与全部474张定制插画完成度验证
+ * @description 厨房、浴室SVG资源检查与全部506张定制插画完成度验证
  */
 
 import { describe, expect, it } from "vitest";
@@ -22,6 +22,7 @@ import marineAnimals from "../data/flashcards/marine-animals.json";
 import music from "../data/flashcards/music.json";
 import places from "../data/flashcards/places.json";
 import emotions from "../data/flashcards/emotions.json";
+import body from "../data/flashcards/body.json";
 import school from "../data/flashcards/school.json";
 import shapes from "../data/flashcards/shapes.json";
 import sports from "../data/flashcards/sports.json";
@@ -129,6 +130,10 @@ const EXPECTED_ILLUSTRATION_IDS = new Set([
   "places-gym", "places-airport", "places-train-station", "places-bus-stop", "places-harbor", "places-gas-station",
   "places-parking-lot", "places-pharmacy", "places-church", "places-mosque", "places-temple", "places-factory",
   "places-office", "places-city-hall",
+  "body-head", "body-face", "body-hair", "body-forehead", "body-eyebrow", "body-eye", "body-ear", "body-nose",
+  "body-cheek", "body-mouth", "body-lips", "body-tooth", "body-tongue", "body-chin", "body-neck", "body-shoulder",
+  "body-arm", "body-elbow", "body-wrist", "body-hand", "body-palm", "body-finger", "body-thumb", "body-toe",
+  "body-chest", "body-stomach", "body-back", "body-waist", "body-leg", "body-knee", "body-ankle", "body-foot",
 ]);
 
 function expectSafeSvg(svg: string, cardId: string): void {
@@ -199,13 +204,13 @@ describe("厨房与浴室定制 SVG", () => {
     }
   });
 
-  it("全部474张组合Emoji已替换且24类仍为768张", () => {
-    const allDecks = { animals, shapes, colors, actions, transport, fruits, vegetables, food, drinks, clothing, school, toys, furniture, appliances, kitchen, bathroom, sports, "bicycle-parts": bicycleParts, weather, "marine-animals": marineAnimals, jobs, music, places, emotions };
+  it("全部506张组合Emoji已替换且25类仍为800张", () => {
+    const allDecks = { animals, shapes, colors, actions, transport, fruits, vegetables, food, drinks, clothing, school, toys, furniture, appliances, kitchen, bathroom, sports, "bicycle-parts": bicycleParts, weather, "marine-animals": marineAnimals, jobs, music, places, emotions, body };
     const cards = Object.values(allDecks).flatMap((deck) => deck.cards);
-    expect(cards).toHaveLength(768);
+    expect(cards).toHaveLength(800);
     expect(Object.values(allDecks).every((deck) => deck.cards.length === 32)).toBe(true);
     expect(cards.filter((card) => card.art.kind === "illustration").map((card) => card.id).sort())
       .toEqual([...EXPECTED_ILLUSTRATION_IDS].sort());
-    expect(EXPECTED_ILLUSTRATION_IDS.size).toBe(474);
+    expect(EXPECTED_ILLUSTRATION_IDS.size).toBe(506);
   });
 });

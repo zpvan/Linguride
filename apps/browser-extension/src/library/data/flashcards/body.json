@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "id": "body",
+  "cards": [
+    {
+      "id": "body-head",
+      "word": "head",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-head"
+      },
+      "background": [
+        "#fff0e1",
+        "#ffcfbf"
+      ]
+    },
+    {
+      "id": "body-face",
+      "word": "face",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-face"
+      },
+      "background": [
+        "#fff0f5",
+        "#f6c9da"
+      ]
+    },
+    {
+      "id": "body-hair",
+      "word": "hair",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-hair"
+      },
+      "background": [
+        "#f3eadf",
+        "#dfc3a5"
+      ]
+    },
+    {
+      "id": "body-forehead",
+      "word": "forehead",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-forehead"
+      },
+      "background": [
+        "#fff8d9",
+        "#f3e2a4"
+      ]
+    },
+    {
+      "id": "body-eyebrow",
+      "word": "eyebrow",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-eyebrow"
+      },
+      "background": [
+        "#f3eadf",
+        "#dfc3a5"
+      ]
+    },
+    {
+      "id": "body-eye",
+      "word": "eye",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-eye"
+      },
+      "background": [
+        "#e2f4ff",
+        "#b9dcf5"
+      ]
+    },
+    {
+      "id": "body-ear",
+      "word": "ear",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-ear"
+      },
+      "background": [
+        "#fff0e1",
+        "#ffcfbf"
+      ]
+    },
+    {
+      "id": "body-nose",
+      "word": "nose",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-nose"
+      },
+      "background": [
+        "#fff0f5",
+        "#f6c9da"
+      ]
+    },
+    {
+      "id": "body-cheek",
+      "word": "cheek",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-cheek"
+      },
+      "background": [
+        "#fff0f5",
+        "#f6c9da"
+      ]
+    },
+    {
+      "id": "body-mouth",
+      "word": "mouth",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-mouth"
+      },
+      "background": [
+        "#fff0f5",
+        "#f6c9da"
+      ]
+    },
+    {
+      "id": "body-lips",
+      "word": "lips",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-lips"
+      },
+      "background": [
+        "#fff0f5",
+        "#f6c9da"
+      ]
+    },
+    {
+      "id": "body-tooth",
+      "word": "tooth",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-tooth"
+      },
+      "background": [
+        "#f0f0f5",
+        "#d5d5e2"
+      ]
+    },
+    {
+      "id": "body-tongue",
+      "word": "tongue",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-tongue"
+      },
+      "background": [
+        "#fff0f5",
+        "#f6c9da"
+      ]
+    },
+    {
+      "id": "body-chin",
+      "word": "chin",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-chin"
+      },
+      "background": [
+        "#fff0e1",
+        "#ffcfbf"
+      ]
+    },
+    {
+      "id": "body-neck",
+      "word": "neck",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-neck"
+      },
+      "background": [
+        "#fff8d9",
+        "#f3e2a4"
+      ]
+    },
+    {
+      "id": "body-shoulder",
+      "word": "shoulder",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-shoulder"
+      },
+      "background": [
+        "#f0e6ff",
+        "#d6c1f5"
+      ]
+    },
+    {
+      "id": "body-arm",
+      "word": "arm",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-arm"
+      },
+      "background": [
+        "#fff0e1",
+        "#ffcfbf"
+      ]
+    },
+    {
+      "id": "body-elbow",
+      "word": "elbow",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-elbow"
+      },
+      "background": [
+        "#fff8d9",
+        "#f3e2a4"
+      ]
+    },
+    {
+      "id": "body-wrist",
+      "word": "wrist",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-wrist"
+      },
+      "background": [
+        "#e0f7fa",
+        "#b2ebf2"
+      ]
+    },
+    {
+      "id": "body-hand",
+      "word": "hand",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-hand"
+      },
+      "background": [
+        "#fff0f5",
+        "#f6c9da"
+      ]
+    },
+    {
+      "id": "body-palm",
+      "word": "palm",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-palm"
+      },
+      "background": [
+        "#fff0e1",
+        "#ffcfbf"
+      ]
+    },
+    {
+      "id": "body-finger",
+      "word": "finger",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-finger"
+      },
+      "background": [
+        "#fff8d9",
+        "#f3e2a4"
+      ]
+    },
+    {
+      "id": "body-thumb",
+      "word": "thumb",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-thumb"
+      },
+      "background": [
+        "#e5f8ed",
+        "#bce6cc"
+      ]
+    },
+    {
+      "id": "body-toe",
+      "word": "toe",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-toe"
+      },
+      "background": [
+        "#fff0f5",
+        "#f6c9da"
+      ]
+    },
+    {
+      "id": "body-chest",
+      "word": "chest",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-chest"
+      },
+      "background": [
+        "#f0e6ff",
+        "#d6c1f5"
+      ]
+    },
+    {
+      "id": "body-stomach",
+      "word": "stomach",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-stomach"
+      },
+      "background": [
+        "#fff0e1",
+        "#ffcfbf"
+      ]
+    },
+    {
+      "id": "body-back",
+      "word": "back",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-back"
+      },
+      "background": [
+        "#f3eadf",
+        "#dfc3a5"
+      ]
+    },
+    {
+      "id": "body-waist",
+      "word": "waist",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-waist"
+      },
+      "background": [
+        "#f0e6ff",
+        "#d6c1f5"
+      ]
+    },
+    {
+      "id": "body-leg",
+      "word": "leg",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-leg"
+      },
+      "background": [
+        "#fff0e1",
+        "#ffcfbf"
+      ]
+    },
+    {
+      "id": "body-knee",
+      "word": "knee",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-knee"
+      },
+      "background": [
+        "#fff8d9",
+        "#f3e2a4"
+      ]
+    },
+    {
+      "id": "body-ankle",
+      "word": "ankle",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-ankle"
+      },
+      "background": [
+        "#e0f7fa",
+        "#b2ebf2"
+      ]
+    },
+    {
+      "id": "body-foot",
+      "word": "foot",
+      "art": {
+        "kind": "illustration",
+        "illustration": "body-foot"
+      },
+      "background": [
+        "#e5f8ed",
+        "#bce6cc"
+      ]
+    }
+  ]
+}

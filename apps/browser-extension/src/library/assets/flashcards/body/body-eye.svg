@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs><linearGradient id="body-eye-main" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fcd7b0"/><stop offset="1" stop-color="#eda66f"/></linearGradient><filter id="body-eye-shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#334155" flood-opacity=".18"/></filter></defs>
+  <g filter="url(#body-eye-shadow)"><path d="M9 51C27 22 72 22 91 51 73 80 28 80 9 51Z" fill="#fff" stroke="#9a5b36" stroke-width="2"/><circle cx="50" cy="51" r="18" fill="#38bdf8" stroke="#075985" stroke-width="2"/><circle cx="50" cy="51" r="8" fill="#1f2937"/><circle cx="56" cy="44" r="4" fill="#fff"/><path d="M15 38 9 30M27 28l-2-9M73 28l3-9M85 38l7-8" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/></g>
+</svg>
