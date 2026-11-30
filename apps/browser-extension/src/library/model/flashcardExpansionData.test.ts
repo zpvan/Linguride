@@ -23,6 +23,7 @@ import music from "../data/flashcards/music.json";
 import places from "../data/flashcards/places.json";
 import emotions from "../data/flashcards/emotions.json";
 import body from "../data/flashcards/body.json";
+import tools from "../data/flashcards/tools.json";
 import school from "../data/flashcards/school.json";
 import shapes from "../data/flashcards/shapes.json";
 import sports from "../data/flashcards/sports.json";
@@ -44,6 +45,7 @@ import { musicExpansion } from "./__fixtures__/flashcardMusicExpansion";
 import { placesExpansion } from "./__fixtures__/flashcardPlacesExpansion";
 import { emotionsExpansion } from "./__fixtures__/flashcardEmotionsExpansion";
 import { bodyExpansion } from "./__fixtures__/flashcardBodyExpansion";
+import { toolsExpansion } from "./__fixtures__/flashcardToolsExpansion";
 import { isFlashcardDeck, type FlashcardCategoryId } from "./flashcard";
 
 function expectExpansion(
@@ -225,6 +227,19 @@ describe("第十三批身体部位认图卡片", () => {
     expect(allDecks).toHaveLength(25);
     for (const deck of allDecks) expect(deck.cards).toHaveLength(32);
     expect(allDecks.reduce((total, deck) => total + deck.cards.length, 0)).toBe(800);
+  });
+});
+
+describe("第十四批工具与维修用品认图卡片", () => {
+  it("工具与维修用品分类包含 32 张且总数为 832", () => {
+    expectExpansion(tools, "tools", toolsExpansion);
+    const allDecks = [
+      animals, shapes, colors, actions, transport, fruits, vegetables, food,
+      drinks, clothing, school, toys, furniture, appliances, kitchen, bathroom, sports, bicycleParts, weather, marineAnimals, jobs, music, places, emotions, body, tools,
+    ];
+    expect(allDecks).toHaveLength(26);
+    for (const deck of allDecks) expect(deck.cards).toHaveLength(32);
+    expect(allDecks.reduce((total, deck) => total + deck.cards.length, 0)).toBe(832);
   });
 
   it("颜色不再包含难以区分的米白和蓝绿色近义色卡", () => {

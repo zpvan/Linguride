@@ -1,6 +1,6 @@
 /**
  * @file flashcardKitchenBathroomIllustrationData.test.ts
- * @description 厨房、浴室SVG资源检查与全部506张定制插画完成度验证
+ * @description 厨房、浴室SVG资源检查与全部538张定制插画完成度验证
  */
 
 import { describe, expect, it } from "vitest";
@@ -23,6 +23,7 @@ import music from "../data/flashcards/music.json";
 import places from "../data/flashcards/places.json";
 import emotions from "../data/flashcards/emotions.json";
 import body from "../data/flashcards/body.json";
+import tools from "../data/flashcards/tools.json";
 import school from "../data/flashcards/school.json";
 import shapes from "../data/flashcards/shapes.json";
 import sports from "../data/flashcards/sports.json";
@@ -134,6 +135,10 @@ const EXPECTED_ILLUSTRATION_IDS = new Set([
   "body-cheek", "body-mouth", "body-lips", "body-tooth", "body-tongue", "body-chin", "body-neck", "body-shoulder",
   "body-arm", "body-elbow", "body-wrist", "body-hand", "body-palm", "body-finger", "body-thumb", "body-toe",
   "body-chest", "body-stomach", "body-back", "body-waist", "body-leg", "body-knee", "body-ankle", "body-foot",
+  "tools-hammer", "tools-mallet", "tools-screwdriver", "tools-wrench", "tools-pliers", "tools-wire-cutters", "tools-saw", "tools-hacksaw",
+  "tools-drill", "tools-drill-bit", "tools-nail", "tools-screw", "tools-bolt", "tools-nut", "tools-toolbox", "tools-tape-measure",
+  "tools-level", "tools-utility-knife", "tools-chisel", "tools-file", "tools-sandpaper", "tools-clamp", "tools-vise", "tools-axe",
+  "tools-shovel", "tools-ladder", "tools-paintbrush", "tools-paint-roller", "tools-crowbar", "tools-hex-key", "tools-workbench", "tools-duct-tape",
 ]);
 
 function expectSafeSvg(svg: string, cardId: string): void {
@@ -204,13 +209,13 @@ describe("厨房与浴室定制 SVG", () => {
     }
   });
 
-  it("全部506张组合Emoji已替换且25类仍为800张", () => {
-    const allDecks = { animals, shapes, colors, actions, transport, fruits, vegetables, food, drinks, clothing, school, toys, furniture, appliances, kitchen, bathroom, sports, "bicycle-parts": bicycleParts, weather, "marine-animals": marineAnimals, jobs, music, places, emotions, body };
+  it("全部538张组合Emoji已替换且26类仍为832张", () => {
+    const allDecks = { animals, shapes, colors, actions, transport, fruits, vegetables, food, drinks, clothing, school, toys, furniture, appliances, kitchen, bathroom, sports, "bicycle-parts": bicycleParts, weather, "marine-animals": marineAnimals, jobs, music, places, emotions, body, tools };
     const cards = Object.values(allDecks).flatMap((deck) => deck.cards);
-    expect(cards).toHaveLength(800);
+    expect(cards).toHaveLength(832);
     expect(Object.values(allDecks).every((deck) => deck.cards.length === 32)).toBe(true);
     expect(cards.filter((card) => card.art.kind === "illustration").map((card) => card.id).sort())
       .toEqual([...EXPECTED_ILLUSTRATION_IDS].sort());
-    expect(EXPECTED_ILLUSTRATION_IDS.size).toBe(506);
+    expect(EXPECTED_ILLUSTRATION_IDS.size).toBe(538);
   });
 });

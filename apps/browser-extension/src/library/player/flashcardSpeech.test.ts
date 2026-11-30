@@ -88,6 +88,12 @@ describe("buildFlashcardSpeechText", () => {
     );
   });
 
+  it("工具和耗材使用正确名词句式", () => {
+    expect(buildFlashcardSpeechText("tools", "hammer")).toBe("hammer, hammer, hammer. This is a hammer.");
+    expect(buildFlashcardSpeechText("tools", "sandpaper")).toBe("sandpaper, sandpaper, sandpaper. This is a sheet of sandpaper.");
+    expect(buildFlashcardSpeechText("tools", "duct tape")).toBe("duct tape, duct tape, duct tape. This is a roll of duct tape.");
+  });
+
   it("动作使用 I can 例句", () => {
     expect(buildFlashcardSpeechText("actions", "run")).toBe(
       "run, run, run. I can run."

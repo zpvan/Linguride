@@ -36,6 +36,7 @@ const CATEGORY_BACKGROUNDS: Record<FlashcardCategoryId, [string, string]> = {
   places: ["#eff6ff", "#dbeafe"],
   emotions: ["#fff7ed", "#fed7aa"],
   body: ["#fff1f2", "#fecdd3"],
+  tools: ["#f8fafc", "#e2e8f0"],
 };
 
 export interface FlashcardHomeHandlers {

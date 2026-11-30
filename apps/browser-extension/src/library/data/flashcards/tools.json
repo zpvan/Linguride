@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "id": "tools",
+  "cards": [
+    {
+      "id": "tools-hammer",
+      "word": "hammer",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-hammer"
+      },
+      "background": [
+        "#fff0e1",
+        "#ffcfbf"
+      ]
+    },
+    {
+      "id": "tools-mallet",
+      "word": "mallet",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-mallet"
+      },
+      "background": [
+        "#f0f0f5",
+        "#d5d5e2"
+      ]
+    },
+    {
+      "id": "tools-screwdriver",
+      "word": "screwdriver",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-screwdriver"
+      },
+      "background": [
+        "#fff8d9",
+        "#f3e2a4"
+      ]
+    },
+    {
+      "id": "tools-wrench",
+      "word": "wrench",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-wrench"
+      },
+      "background": [
+        "#e2f4ff",
+        "#b9dcf5"
+      ]
+    },
+    {
+      "id": "tools-pliers",
+      "word": "pliers",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-pliers"
+      },
+      "background": [
+        "#fff0f5",
+        "#f6c9da"
+      ]
+    },
+    {
+      "id": "tools-wire-cutters",
+      "word": "wire cutters",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-wire-cutters"
+      },
+      "background": [
+        "#e0f7fa",
+        "#b2ebf2"
+      ]
+    },
+    {
+      "id": "tools-saw",
+      "word": "saw",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-saw"
+      },
+      "background": [
+        "#f3eadf",
+        "#dfc3a5"
+      ]
+    },
+    {
+      "id": "tools-hacksaw",
+      "word": "hacksaw",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-hacksaw"
+      },
+      "background": [
+        "#f0f0f5",
+        "#d5d5e2"
+      ]
+    },
+    {
+      "id": "tools-drill",
+      "word": "drill",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-drill"
+      },
+      "background": [
+        "#fff8d9",
+        "#f3e2a4"
+      ]
+    },
+    {
+      "id": "tools-drill-bit",
+      "word": "drill bit",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-drill-bit"
+      },
+      "background": [
+        "#e2f4ff",
+        "#b9dcf5"
+      ]
+    },
+    {
+      "id": "tools-nail",
+      "word": "nail",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-nail"
+      },
+      "background": [
+        "#f0f0f5",
+        "#d5d5e2"
+      ]
+    },
+    {
+      "id": "tools-screw",
+      "word": "screw",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-screw"
+      },
+      "background": [
+        "#fff0e1",
+        "#ffcfbf"
+      ]
+    },
+    {
+      "id": "tools-bolt",
+      "word": "bolt",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-bolt"
+      },
+      "background": [
+        "#e2f4ff",
+        "#b9dcf5"
+      ]
+    },
+    {
+      "id": "tools-nut",
+      "word": "nut",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-nut"
+      },
+      "background": [
+        "#f0e6ff",
+        "#d6c1f5"
+      ]
+    },
+    {
+      "id": "tools-toolbox",
+      "word": "toolbox",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-toolbox"
+      },
+      "background": [
+        "#fff0f5",
+        "#f6c9da"
+      ]
+    },
+    {
+      "id": "tools-tape-measure",
+      "word": "tape measure",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-tape-measure"
+      },
+      "background": [
+        "#fff8d9",
+        "#f3e2a4"
+      ]
+    },
+    {
+      "id": "tools-level",
+      "word": "level",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-level"
+      },
+      "background": [
+        "#e5f8ed",
+        "#bce6cc"
+      ]
+    },
+    {
+      "id": "tools-utility-knife",
+      "word": "utility knife",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-utility-knife"
+      },
+      "background": [
+        "#fff0e1",
+        "#ffcfbf"
+      ]
+    },
+    {
+      "id": "tools-chisel",
+      "word": "chisel",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-chisel"
+      },
+      "background": [
+        "#f3eadf",
+        "#dfc3a5"
+      ]
+    },
+    {
+      "id": "tools-file",
+      "word": "file",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-file"
+      },
+      "background": [
+        "#f0f0f5",
+        "#d5d5e2"
+      ]
+    },
+    {
+      "id": "tools-sandpaper",
+      "word": "sandpaper",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-sandpaper"
+      },
+      "background": [
+        "#f3eadf",
+        "#dfc3a5"
+      ]
+    },
+    {
+      "id": "tools-clamp",
+      "word": "clamp",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-clamp"
+      },
+      "background": [
+        "#f0e6ff",
+        "#d6c1f5"
+      ]
+    },
+    {
+      "id": "tools-vise",
+      "word": "vise",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-vise"
+      },
+      "background": [
+        "#e2f4ff",
+        "#b9dcf5"
+      ]
+    },
+    {
+      "id": "tools-axe",
+      "word": "axe",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-axe"
+      },
+      "background": [
+        "#fff0e1",
+        "#ffcfbf"
+      ]
+    },
+    {
+      "id": "tools-shovel",
+      "word": "shovel",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-shovel"
+      },
+      "background": [
+        "#e5f8ed",
+        "#bce6cc"
+      ]
+    },
+    {
+      "id": "tools-ladder",
+      "word": "ladder",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-ladder"
+      },
+      "background": [
+        "#fff8d9",
+        "#f3e2a4"
+      ]
+    },
+    {
+      "id": "tools-paintbrush",
+      "word": "paintbrush",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-paintbrush"
+      },
+      "background": [
+        "#fff0f5",
+        "#f6c9da"
+      ]
+    },
+    {
+      "id": "tools-paint-roller",
+      "word": "paint roller",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-paint-roller"
+      },
+      "background": [
+        "#e0f7fa",
+        "#b2ebf2"
+      ]
+    },
+    {
+      "id": "tools-crowbar",
+      "word": "crowbar",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-crowbar"
+      },
+      "background": [
+        "#fff0f5",
+        "#f6c9da"
+      ]
+    },
+    {
+      "id": "tools-hex-key",
+      "word": "hex key",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-hex-key"
+      },
+      "background": [
+        "#f0e6ff",
+        "#d6c1f5"
+      ]
+    },
+    {
+      "id": "tools-workbench",
+      "word": "workbench",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-workbench"
+      },
+      "background": [
+        "#f3eadf",
+        "#dfc3a5"
+      ]
+    },
+    {
+      "id": "tools-duct-tape",
+      "word": "duct tape",
+      "art": {
+        "kind": "illustration",
+        "illustration": "tools-duct-tape"
+      },
+      "background": [
+        "#f0f0f5",
+        "#d5d5e2"
+      ]
+    }
+  ]
+}

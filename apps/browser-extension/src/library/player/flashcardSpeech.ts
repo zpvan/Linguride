@@ -31,6 +31,8 @@ const NOUN_PHRASE_OVERRIDES: Record<string, string> = {
   chopsticks: "a pair of chopsticks",
   tongs: "a pair of tongs",
   uniform: "a uniform",
+  sandpaper: "a sheet of sandpaper",
+  "duct tape": "a roll of duct tape",
 };
 
 export function buildFlashcardSpeechText(
@@ -59,6 +61,7 @@ export function buildFlashcardSpeechText(
     case "jobs":
     case "music":
     case "places":
+    case "tools":
       if (UNCOUNTABLE_WORDS[category]?.has(word)) {
         return `${repeated} This is ${word}.`;
       }
